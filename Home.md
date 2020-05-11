@@ -1,13 +1,14 @@
 Welcome to the Lab2_Python wiki!
 
 BY
+
 Team 2
+
 Akhil Teja Kanugolu – 16297766
 Geetanjali Makineni – 16290659
 
-Github Link: https://github.com/akhilkanugolu/Lab2_Python
+
 Video Link: https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=dd2d29bf-e03b-43a6-b955-abb80047ab7f
-Wiki Link: https://github.com/akhilkanugolu/Lab2_Python/wiki
 
 
 **Introduction:**
