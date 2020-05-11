@@ -109,9 +109,18 @@ We have altered the past projects for this execution utilizing LSTM. We have tak
 
 Task 7:
 
+We have downloaded the MNIST dataset, and utilizing the autoencoders we have encoded and decoded a specific picture. 
+
+We have imported all the libraries that are required. We are stacking the information from mnist from keras. dataset library. Presently we are scaling the information by changing over it into glide and partitioning it by 255, so that navigating should be possible somewhere in the range of 0 and 1. At that point we are reshaping the preparation and testing information.
 
 ![](https://github.com/akhilkanugolu/Lab2_Python/blob/master/7.1.png)
+
+In this progression we perform encoding and deciphering and use autoencoder to manufacture the model and gather it utilizing adadelta as the streamlining agent and binary_crossentropy as misfortune. Finally fit the model utilizing 15 ages and 256 as clump size. We use encoding to speak to the information and disentangling to get the lossy reproduction of the information. 
+
 ![](https://github.com/akhilkanugolu/Lab2_Python/blob/master/7.2.png)
+
+As we were approached to play out the encoding and translating on a solitary picture. In this step we are showing the picture before encoding, which is from the test informational collection.
+
 ![](https://github.com/akhilkanugolu/Lab2_Python/blob/master/7.3.png)
 ![](https://github.com/akhilkanugolu/Lab2_Python/blob/master/7.4.png)
 ![](https://github.com/akhilkanugolu/Lab2_Python/blob/master/7.5.png)
