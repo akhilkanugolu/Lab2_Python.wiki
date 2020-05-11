@@ -87,8 +87,33 @@ Task 4:
 
 Task 5:
 
-![](https://github.com/akhilkanugolu/Lab2_Python/blob/master/1.1.png)
-![](https://github.com/akhilkanugolu/Lab2_Python/blob/master/1.1.png)
-![](https://github.com/akhilkanugolu/Lab2_Python/blob/master/1.1.png)
+![](https://github.com/akhilkanugolu/Lab2_Python/blob/master/5.1.png)
+![](https://github.com/akhilkanugolu/Lab2_Python/blob/master/5.2.png)
+![](https://github.com/akhilkanugolu/Lab2_Python/blob/master/5.3.png)
+![](https://github.com/akhilkanugolu/Lab2_Python/blob/master/5.4.png)
+![](https://github.com/akhilkanugolu/Lab2_Python/blob/master/5.5.png)
+![](https://github.com/akhilkanugolu/Lab2_Python/blob/master/5.6.png)
+![](https://github.com/akhilkanugolu/Lab2_Python/blob/master/5.7.png)
+![](https://github.com/akhilkanugolu/Lab2_Python/blob/master/5.8.png)
+![](https://github.com/akhilkanugolu/Lab2_Python/blob/master/5.9.png)
+
+
+Task 6:
+
+We can see from the above two models that accuracy is more for LSTM than CNN model. Then we have tuned our model. 
+
+We have altered the past projects for this execution utilizing CNN. We have taken the model of inquiry 4, and changed the hyper parameters. We have presented the learning rate, changed the quantity of neurons, and changed the misfortune capacity to binary_crossentropy. While fitting the model we have changed the group size. We have acquired an exactness of 86%, which implies there is an expansion in the precision from 69% to 86%. 
+
+We have altered the past projects for this execution utilizing LSTM. We have taken the model of inquiry 5, and changed the hyper parameters. We have presented the learning rate, changed the quantity of neurons, and changed the misfortune capacity to binary_crossentropy. While fitting the model we have changed the clump size. We have gotten a precision of 87%, which implies there is an expansion in the exactness from 63% to 87%.
+
+
+Task 7:
+
+
+![](https://github.com/akhilkanugolu/Lab2_Python/blob/master/7.1.png)
+![](https://github.com/akhilkanugolu/Lab2_Python/blob/master/7.2.png)
+![](https://github.com/akhilkanugolu/Lab2_Python/blob/master/7.3.png)
+![](https://github.com/akhilkanugolu/Lab2_Python/blob/master/7.4.png)
+![](https://github.com/akhilkanugolu/Lab2_Python/blob/master/7.5.png)
 
 
